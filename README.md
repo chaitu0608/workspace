@@ -1,3 +1,6 @@
+> **Maintained by [Chaitanya Dhamdhere](https://github.com/chaitu0608)** as part of [Agent Stack](https://github.com/chaitu0608/agent-stack).
+> Swarm guide: [AGENT-STACK.md](AGENT-STACK.md) · Upstream: [gemini-cli-extensions/workspace](https://github.com/gemini-cli-extensions/workspace) · License: Apache-2.0
+
 # Google Workspace Extension for Gemini CLI
 
 [![Build Status](https://github.com/gemini-cli-extensions/workspace/actions/workflows/ci.yml/badge.svg)](https://github.com/gemini-cli-extensions/workspace/actions/workflows/ci.yml)
